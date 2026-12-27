@@ -1,6 +1,5 @@
 # Peter Alcock
 
-**Founder, MailTexter, Inc. & DeskStub, Inc.**
 Fractional CTO · Head of AI · Fractional CISO · Boston, MA
 
 I build software that stays up when it matters, and AI that businesses can trust with their customers. For more than fifteen years I've worked on high-reliability, security-sensitive systems, from live streaming at HBO to 24/7 police dispatch at Mark43 to HIPAA-regulated healthcare platforms.
